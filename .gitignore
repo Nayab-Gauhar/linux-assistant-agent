@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+
+# Python environments and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Test and lint caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local artifacts
+*.log
